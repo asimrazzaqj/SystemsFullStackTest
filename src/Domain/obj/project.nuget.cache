@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "mYqPY24+xys=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\muham\\Downloads\\SystemsFullStackTest-main (1)\\SystemsFullStackTest-main\\SystemsFullStackTest\\src\\Domain\\Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\muham\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\muham\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\muham\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}
